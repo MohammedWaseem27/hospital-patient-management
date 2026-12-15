@@ -67,7 +67,7 @@ Install the required libraries:
 
 `pip install -r requirements.txt`
 
-Open `generate.ipynb` in Jupyter Notebook or VS Code and execute all cells sequentially.
+Open `generate_patients.ipynb` in Jupyter Notebook or VS Code and execute all cells sequentially.
 
 ## Future Enhancements
 
